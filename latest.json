@@ -1,0 +1,7 @@
+{
+ "build": 9,
+ "needs": 1,
+ "file": "plate-glass-9.pack",
+ "size": 4668308,
+ "sha256": "8409f8f29f0cd6cc803f5b8df2c4e679689ed6838e44852cdcadf21c62d3a046"
+}
