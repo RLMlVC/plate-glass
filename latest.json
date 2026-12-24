@@ -1,7 +1,7 @@
 {
- "build": 23,
+ "build": 24,
  "needs": 1,
- "file": "plate-glass-23.pack",
- "size": 42035715,
- "sha256": "ace0f38179eed6689d48021543bc3c1517578510a9b25039ec5cfbe3d6e1ffc5"
+ "file": "plate-glass-24.pack",
+ "size": 49120163,
+ "sha256": "d064c10c7fd61ca3fb6f0a3320134f6a850e82bd07bdef781c2793ec2c47480e"
 }
